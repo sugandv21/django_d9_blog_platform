@@ -1,0 +1,19 @@
+{% extends "blog/layout/base.html" %}
+
+{% load static %}
+
+{% block content %}
+<div class="container mt-4">
+  <div class="card shadow">
+    <div class="card-body">
+      <h2 class="card-title">{{ post.title }}</h2>
+      <p class="text-muted">
+        Category: {{ post.category.name }} | Published: {{ post.published_date|date:"M d, Y" }}
+      </p>
+      <hr>
+      <p>{{ post.content|linebreaks }}</p>
+      <a href="{% url 'post_list' %}" class="btn btn-secondary mt-3">← Back to Posts</a>
+    </div>
+  </div>
+</div>
+{% endblock %}

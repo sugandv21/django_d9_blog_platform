@@ -1,0 +1,186 @@
+[
+  {
+    "model": "blog.category",
+    "pk": 1,
+    "fields": { "name": "Science" }
+  },
+  {
+    "model": "blog.category",
+    "pk": 2,
+    "fields": { "name": "Health & Fitness" }
+  },
+  {
+    "model": "blog.category",
+    "pk": 3,
+    "fields": { "name": "Food" }
+  },
+  {
+    "model": "blog.category",
+    "pk": 4,
+    "fields": { "name": "Business" }
+  },
+
+  {
+    "model": "blog.post",
+    "pk": 1,
+    "fields": {
+      "title": "Exploring the Solar System",
+      "content": "Scientists are preparing new missions to Mars and beyond, aiming to discover whether life exists elsewhere in the universe...",
+      "category": 1,
+      "published_date": "2025-09-01T10:00:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 2,
+    "fields": {
+      "title": "The Mysteries of Black Holes",
+      "content": "Black holes continue to intrigue astronomers with their ability to warp space-time and consume everything in their path...",
+      "category": 1,
+      "published_date": "2025-09-02T14:00:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 3,
+    "fields": {
+      "title": "Climate Change and Its Global Impact",
+      "content": "Rising temperatures, melting glaciers, and shifting weather patterns highlight the urgency of addressing climate change...",
+      "category": 1,
+      "published_date": "2025-09-03T09:30:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 4,
+    "fields": {
+      "title": "The Human Brain: A Scientific Marvel",
+      "content": "From memory to creativity, the brain is one of the most complex organs ever studied by science...",
+      "category": 1,
+      "published_date": "2025-09-04T12:15:00Z"
+    }
+  },
+
+  {
+    "model": "blog.post",
+    "pk": 5,
+    "fields": {
+      "title": "10-Minute Home Workouts",
+      "content": "You don’t need fancy equipment to stay fit. Short daily workouts can improve strength and flexibility...",
+      "category": 2,
+      "published_date": "2025-09-05T07:00:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 6,
+    "fields": {
+      "title": "The Benefits of Meditation",
+      "content": "Meditation helps reduce stress, improve focus, and boost emotional health with just a few minutes a day...",
+      "category": 2,
+      "published_date": "2025-09-06T09:00:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 7,
+    "fields": {
+      "title": "Healthy Eating on a Budget",
+      "content": "Eating nutritious meals doesn’t have to be expensive—smart shopping and meal prep can help...",
+      "category": 2,
+      "published_date": "2025-09-07T08:30:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 8,
+    "fields": {
+      "title": "Sleep and Mental Health",
+      "content": "A good night’s sleep is crucial for focus, productivity, and emotional well-being...",
+      "category": 2,
+      "published_date": "2025-09-08T10:45:00Z"
+    }
+  },
+
+  {
+    "model": "blog.post",
+    "pk": 9,
+    "fields": {
+      "title": "Best Street Foods Around the World",
+      "content": "From tacos in Mexico to shawarma in the Middle East, street food reflects culture and flavor like no other...",
+      "category": 3,
+      "published_date": "2025-09-09T13:15:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 10,
+    "fields": {
+      "title": "The Art of Baking Bread",
+      "content": "Bread making combines science and creativity, and fresh homemade bread is making a big comeback...",
+      "category": 3,
+      "published_date": "2025-09-10T16:00:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 11,
+    "fields": {
+      "title": "Plant-Based Diets Explained",
+      "content": "Vegetarian and vegan diets are on the rise, offering health benefits and promoting sustainability...",
+      "category": 3,
+      "published_date": "2025-09-11T09:00:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 12,
+    "fields": {
+      "title": "Coffee Culture Around the Globe",
+      "content": "From Italian espresso to Turkish coffee, every country has its unique way of enjoying this beverage...",
+      "category": 3,
+      "published_date": "2025-09-12T11:30:00Z"
+    }
+  },
+
+  {
+    "model": "blog.post",
+    "pk": 13,
+    "fields": {
+      "title": "Starting Your Own Business",
+      "content": "Entrepreneurship requires planning, persistence, and adaptability in a rapidly changing market...",
+      "category": 4,
+      "published_date": "2025-09-13T08:00:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 14,
+    "fields": {
+      "title": "The Power of Networking",
+      "content": "Building relationships is one of the most effective ways to grow in your career or business...",
+      "category": 4,
+      "published_date": "2025-09-14T09:20:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 15,
+    "fields": {
+      "title": "E-commerce Trends in 2025",
+      "content": "Online shopping continues to dominate, with AI-driven personalization shaping the customer journey...",
+      "category": 4,
+      "published_date": "2025-09-15T15:30:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 16,
+    "fields": {
+      "title": "Personal Finance Basics",
+      "content": "Budgeting, saving, and investing are essential skills for financial independence...",
+      "category": 4,
+      "published_date": "2025-09-16T12:10:00Z"
+    }
+  }
+]
